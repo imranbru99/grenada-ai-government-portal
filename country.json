@@ -1,0 +1,717 @@
+{
+  "name": "Grenada",
+  "slug": "grenada",
+  "iso2": "GD",
+  "accent": "#CE1126",
+  "capital": "St. George's",
+  "officialName": "Grenada",
+  "tagline": "St. George's and the parishes, through Dickon Mitchell's cabinet.",
+  "population": "About 115,000",
+  "departmentsOnline": 11,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "The current Grenada cabinet, including the blue economy and climate resilience.",
+    "Parish, town or village, and locality, plus Carriacou.",
+    "Health and wellness, and education and youth, are the deep examples."
+  ],
+  "priorityServices": [
+    "prime-minister",
+    "legal",
+    "foreign",
+    "carriacou",
+    "infrastructure",
+    "climate"
+  ],
+  "nationalFocus": "Use Mitchell's combined portfolios, and keep Carriacou and Petite Martinique visible.",
+  "geo": {
+    "levels": [
+      "Parish",
+      "Town or village",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Saint George",
+        "districts": [
+          {
+            "name": "St. George's",
+            "areas": [
+              "Carenage",
+              "Market Square",
+              "Grand Anse"
+            ]
+          },
+          {
+            "name": "Gouyave road villages",
+            "areas": [
+              "Grand Anse",
+              "Morne Rouge"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint Andrew",
+        "districts": [
+          {
+            "name": "Grenville",
+            "areas": [
+              "Grenville",
+              "Marquis"
+            ]
+          },
+          {
+            "name": "Pearls",
+            "areas": [
+              "Pearls",
+              "Conference"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint Patrick",
+        "districts": [
+          {
+            "name": "Sauteurs",
+            "areas": [
+              "Sauteurs",
+              "Mount Craven"
+            ]
+          },
+          {
+            "name": "River Sallee",
+            "areas": [
+              "River Sallee",
+              "Hermitage"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint David",
+        "districts": [
+          {
+            "name": "St. David's",
+            "areas": [
+              "Perdmontemps",
+              "Westerhall"
+            ]
+          },
+          {
+            "name": "La Tante",
+            "areas": [
+              "La Tante",
+              "Corinth"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint John",
+        "districts": [
+          {
+            "name": "Gouyave",
+            "areas": [
+              "Gouyave",
+              "Maran"
+            ]
+          },
+          {
+            "name": "Grand Roy",
+            "areas": [
+              "Grand Roy",
+              "Florida"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint Mark",
+        "districts": [
+          {
+            "name": "Victoria",
+            "areas": [
+              "Victoria",
+              "Waltham"
+            ]
+          },
+          {
+            "name": "Nonpareil",
+            "areas": [
+              "Nonpareil",
+              "Tuilleries"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Carriacou and Petite Martinique",
+        "districts": [
+          {
+            "name": "Hillsborough",
+            "areas": [
+              "Hillsborough",
+              "Harvey Vale"
+            ]
+          },
+          {
+            "name": "Petite Martinique",
+            "areas": [
+              "Petite Martinique",
+              "Madame Pierre"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The King is head of state, represented by a governor-general, and the prime minister leads the cabinet.",
+  "executive": "King Charles III is head of state, represented in Grenada by a governor-general. Prime Minister Dickon Mitchell leads the cabinet and holds finance, national security, home affairs, public administration, information and disaster management. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Grenada services for Prime Minister Dickon Mitchell: health and wellness, education and youth, the blue economy, and Carriacou and Petite Martinique local government.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Grenada",
+    "https://www.gov.gd/"
+  ],
+  "ministries": [
+    {
+      "slug": "prime-minister",
+      "name": "Office of the Prime Minister — Finance, National Security and Disaster Management",
+      "description": "Office of the Prime Minister — Finance, National Security and Disaster Management is the desk residents of Grenada use for Budget address, Disaster-management notice, and Public-administration circular. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Budget address",
+          "description": "Budget address is a live service of Office of the Prime Minister — Finance, National Security and Disaster Management. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Disaster-management notice",
+          "description": "Disaster-management notice is a live service of Office of the Prime Minister — Finance, National Security and Disaster Management. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Public-administration circular",
+          "description": "Public-administration circular is a live service of Office of the Prime Minister — Finance, National Security and Disaster Management. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Budget address file was sent back because the name on the form does not match the civil register used by Office of the Prime Minister — Finance, National Security and Disaster Management.",
+        "The receipt for Disaster-management notice is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Public-administration circular without travelling twice."
+      ],
+      "documentTips": [
+        "For Budget address, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Disaster-management notice, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Budget address",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Office of the Prime Minister — Finance, National Security and Disaster Management. Ask whether Budget address is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Budget address with the name and date already held for Disaster-management notice."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Public-administration circular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "legal",
+      "name": "Ministry of Legal Affairs, Labour and Consumer Affairs",
+      "description": "Ministry of Legal Affairs, Labour and Consumer Affairs is the desk residents of Grenada use for Birth certificate, Labour complaint, and Consumer complaint. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Birth certificate",
+          "description": "Birth certificate is a live service of Ministry of Legal Affairs, Labour and Consumer Affairs. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is a live service of Ministry of Legal Affairs, Labour and Consumer Affairs. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Consumer complaint",
+          "description": "Consumer complaint is a live service of Ministry of Legal Affairs, Labour and Consumer Affairs. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Birth certificate file was sent back because the name on the form does not match the civil register used by Ministry of Legal Affairs, Labour and Consumer Affairs.",
+        "The receipt for Labour complaint is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Consumer complaint without travelling twice."
+      ],
+      "documentTips": [
+        "For Birth certificate, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Labour complaint, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Birth certificate",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Legal Affairs, Labour and Consumer Affairs. Ask whether Birth certificate is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Birth certificate with the name and date already held for Labour complaint."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Consumer complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs, Trade and Export Development",
+      "description": "Ministry of Foreign Affairs, Trade and Export Development is the desk residents of Grenada use for Grenadian passport, Export certificate, and Apostille. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Grenadian passport",
+          "description": "Grenadian passport is a live service of Ministry of Foreign Affairs, Trade and Export Development. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Export certificate",
+          "description": "Export certificate is a live service of Ministry of Foreign Affairs, Trade and Export Development. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of Ministry of Foreign Affairs, Trade and Export Development. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Grenadian passport file was sent back because the name on the form does not match the civil register used by Ministry of Foreign Affairs, Trade and Export Development.",
+        "The receipt for Export certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Apostille without travelling twice."
+      ],
+      "documentTips": [
+        "For Grenadian passport, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Export certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Grenadian passport",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Foreign Affairs, Trade and Export Development. Ask whether Grenadian passport is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Grenadian passport with the name and date already held for Export certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Apostille."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "carriacou",
+      "name": "Ministry of Carriacou, Petite Martinique and Local Government",
+      "description": "Ministry of Carriacou, Petite Martinique and Local Government is the desk residents of Grenada use for Local-government permit, Island-ferry notice, and Dependency project file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Ship",
+      "services": [
+        {
+          "name": "Local-government permit",
+          "description": "Local-government permit is a live service of Ministry of Carriacou, Petite Martinique and Local Government. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Island-ferry notice",
+          "description": "Island-ferry notice is a live service of Ministry of Carriacou, Petite Martinique and Local Government. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Dependency project file",
+          "description": "Dependency project file is a live service of Ministry of Carriacou, Petite Martinique and Local Government. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Local-government permit file was sent back because the name on the form does not match the civil register used by Ministry of Carriacou, Petite Martinique and Local Government.",
+        "The receipt for Island-ferry notice is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Dependency project file without travelling twice."
+      ],
+      "documentTips": [
+        "For Local-government permit, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Island-ferry notice, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Local-government permit",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Carriacou, Petite Martinique and Local Government. Ask whether Local-government permit is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Local-government permit with the name and date already held for Island-ferry notice."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Dependency project file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Infrastructure, Physical Development, Civil Aviation and Transportation",
+      "description": "Ministry of Infrastructure, Physical Development, Civil Aviation and Transportation is the desk residents of Grenada use for Building approval, Driving licence, and Airport permit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Building approval",
+          "description": "Building approval is a live service of Ministry of Infrastructure, Physical Development, Civil Aviation and Transportation. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is a live service of Ministry of Infrastructure, Physical Development, Civil Aviation and Transportation. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Airport permit",
+          "description": "Airport permit is a live service of Ministry of Infrastructure, Physical Development, Civil Aviation and Transportation. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Building approval file was sent back because the name on the form does not match the civil register used by Ministry of Infrastructure, Physical Development, Civil Aviation and Transportation.",
+        "The receipt for Driving licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Airport permit without travelling twice."
+      ],
+      "documentTips": [
+        "For Building approval, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Driving licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Building approval",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Infrastructure, Physical Development, Civil Aviation and Transportation. Ask whether Building approval is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Building approval with the name and date already held for Driving licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Airport permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "climate",
+      "name": "Ministry of Climate Resilience, Environment and Renewable Energy",
+      "description": "Ministry of Climate Resilience, Environment and Renewable Energy is the desk residents of Grenada use for Environmental clearance, Renewable-energy permit, and Climate-project file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Environmental clearance",
+          "description": "Environmental clearance is a live service of Ministry of Climate Resilience, Environment and Renewable Energy. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Renewable-energy permit",
+          "description": "Renewable-energy permit is a live service of Ministry of Climate Resilience, Environment and Renewable Energy. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Climate-project file",
+          "description": "Climate-project file is a live service of Ministry of Climate Resilience, Environment and Renewable Energy. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Environmental clearance file was sent back because the name on the form does not match the civil register used by Ministry of Climate Resilience, Environment and Renewable Energy.",
+        "The receipt for Renewable-energy permit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Climate-project file without travelling twice."
+      ],
+      "documentTips": [
+        "For Environmental clearance, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Renewable-energy permit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental clearance",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Climate Resilience, Environment and Renewable Energy. Ask whether Environmental clearance is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Environmental clearance with the name and date already held for Renewable-energy permit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Climate-project file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Ministry of Social and Community Development, Housing and Gender Affairs",
+      "description": "Ministry of Social and Community Development, Housing and Gender Affairs is the desk residents of Grenada use for Housing application, Gender-affairs referral, and Community grant. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Housing application",
+          "description": "Housing application is a live service of Ministry of Social and Community Development, Housing and Gender Affairs. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Gender-affairs referral",
+          "description": "Gender-affairs referral is a live service of Ministry of Social and Community Development, Housing and Gender Affairs. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Community grant",
+          "description": "Community grant is a live service of Ministry of Social and Community Development, Housing and Gender Affairs. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Housing application file was sent back because the name on the form does not match the civil register used by Ministry of Social and Community Development, Housing and Gender Affairs.",
+        "The receipt for Gender-affairs referral is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Community grant without travelling twice."
+      ],
+      "documentTips": [
+        "For Housing application, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Gender-affairs referral, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing application",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Social and Community Development, Housing and Gender Affairs. Ask whether Housing application is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Housing application with the name and date already held for Gender-affairs referral."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Community grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mobilisation",
+      "name": "Ministry of Mobilisation, Implementation and Transformation",
+      "description": "Ministry of Mobilisation, Implementation and Transformation is the desk residents of Grenada use for Delivery-unit project, Transformation programme, and Implementation report. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Delivery-unit project",
+          "description": "Delivery-unit project is a live service of Ministry of Mobilisation, Implementation and Transformation. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Transformation programme",
+          "description": "Transformation programme is a live service of Ministry of Mobilisation, Implementation and Transformation. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Implementation report",
+          "description": "Implementation report is a live service of Ministry of Mobilisation, Implementation and Transformation. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Delivery-unit project file was sent back because the name on the form does not match the civil register used by Ministry of Mobilisation, Implementation and Transformation.",
+        "The receipt for Transformation programme is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Implementation report without travelling twice."
+      ],
+      "documentTips": [
+        "For Delivery-unit project, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Transformation programme, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Delivery-unit project",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Mobilisation, Implementation and Transformation. Ask whether Delivery-unit project is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Delivery-unit project with the name and date already held for Transformation programme."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Implementation report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economy",
+      "name": "Ministry of Economic Development, Agriculture, Blue Economy, Tourism and ICT",
+      "description": "Ministry of Economic Development, Agriculture, Blue Economy, Tourism and ICT is the desk residents of Grenada use for Farmer registration, Fishing-boat licence, and Tourism-operator licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Fish",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is a live service of Ministry of Economic Development, Agriculture, Blue Economy, Tourism and ICT. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fishing-boat licence",
+          "description": "Fishing-boat licence is a live service of Ministry of Economic Development, Agriculture, Blue Economy, Tourism and ICT. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tourism-operator licence",
+          "description": "Tourism-operator licence is a live service of Ministry of Economic Development, Agriculture, Blue Economy, Tourism and ICT. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Farmer registration file was sent back because the name on the form does not match the civil register used by Ministry of Economic Development, Agriculture, Blue Economy, Tourism and ICT.",
+        "The receipt for Fishing-boat licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Tourism-operator licence without travelling twice."
+      ],
+      "documentTips": [
+        "For Farmer registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fishing-boat licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Economic Development, Agriculture, Blue Economy, Tourism and ICT. Ask whether Farmer registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Farmer registration with the name and date already held for Fishing-boat licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Tourism-operator licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Youth and Sports",
+      "description": "Ministry of Education, Youth and Sports is the desk residents of Grenada use for Primary-school placement, CSEC entry, and Youth programme. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Primary-school placement",
+          "description": "Primary-school placement is a live service of Ministry of Education, Youth and Sports. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "CSEC entry",
+          "description": "CSEC entry is a live service of Ministry of Education, Youth and Sports. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is a live service of Ministry of Education, Youth and Sports. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Primary-school placement file was sent back because the name on the form does not match the civil register used by Ministry of Education, Youth and Sports.",
+        "The receipt for CSEC entry is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Youth programme without travelling twice."
+      ],
+      "documentTips": [
+        "For Primary-school placement, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For CSEC entry, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Primary-school placement",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Education, Youth and Sports. Ask whether Primary-school placement is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Primary-school placement with the name and date already held for CSEC entry."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Youth programme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "Ministry of Health, Wellness and Religious Affairs",
+      "description": "Ministry of Health, Wellness and Religious Affairs is the desk residents of Grenada use for General Hospital referral, Community clinic card, and Wellness screening. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "General Hospital referral",
+          "description": "General Hospital referral is a live service of Ministry of Health, Wellness and Religious Affairs. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Community clinic card",
+          "description": "Community clinic card is a live service of Ministry of Health, Wellness and Religious Affairs. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Wellness screening",
+          "description": "Wellness screening is a live service of Ministry of Health, Wellness and Religious Affairs. The counter in Grenada records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A General Hospital referral file was sent back because the name on the form does not match the civil register used by Ministry of Health, Wellness and Religious Affairs.",
+        "The receipt for Community clinic card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Wellness screening without travelling twice."
+      ],
+      "documentTips": [
+        "For General Hospital referral, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Community clinic card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File General Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Health, Wellness and Religious Affairs. Ask whether General Hospital referral is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for General Hospital referral with the name and date already held for Community clinic card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Wellness screening."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
